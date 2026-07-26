@@ -8,6 +8,14 @@ weight: 2
 Base URL is wherever you host it. Admin endpoints require
 `Authorization: Bearer <LKM_ADMIN_TOKEN>`.
 
+## GET /
+
+Service name, status, and the endpoint list. Useful as a liveness check.
+
+```json
+{ "service": "lkm", "status": "ok", "endpoints": ["GET  /pubkey", "..."] }
+```
+
 ## POST /keys (admin)
 
 ```json
