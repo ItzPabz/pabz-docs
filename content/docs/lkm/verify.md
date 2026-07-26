@@ -1,10 +1,16 @@
+---
+title: Verifying a key in your app
+weight: 3
+---
+
 # Verifying a key in your app
 
 Verification is offline. Split the key, check the signature against your hardcoded public key,
 then check the expiry.
 
-**Hardcode the public key.** Fetching it at runtime means anyone who can intercept that request
-can hand your app their own public key and mint unlimited licenses.
+> [!WARNING]
+> **Hardcode the public key.** Fetching it at runtime means anyone who can intercept that request
+> can hand your app their own public key and mint unlimited licenses.
 
 ## Python
 

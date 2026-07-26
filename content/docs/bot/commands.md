@@ -1,3 +1,8 @@
+---
+title: Commands
+weight: 2
+---
+
 # Commands
 
 All commands are slash commands: type `/` in any channel the bot can see.

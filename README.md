@@ -1,34 +1,48 @@
 # pabz-docs
 
-Public documentation for pabz.dev projects. Built with [mdBook](https://rust-lang.github.io/mdBook/).
+Public documentation for pabz.dev projects. Hugo with the
+[hugo-book](https://github.com/alex-shpak/hugo-book) theme -- GitBook-style three-column layout.
 
 ## Edit
 
 ```powershell
-mdbook serve        # http://localhost:3000, live reloads on save
+git clone --recurse-submodules https://github.com/ItzPabz/pabz-docs
+cd pabz-docs
+hugo server
 ```
 
-`cargo install mdbook` if you do not have it.
+`http://localhost:1313`, live reloads on save. If you already cloned without submodules:
+`git submodule update --init --recursive`.
 
 ## Structure
 
-`src/SUMMARY.md` is the whole structure. A bare `# Heading` in it becomes a sidebar section; a page
-not listed there is not built.
+The left nav is generated from the `content/docs/` tree -- there is no index file to maintain.
 
-Adding a project is one new block:
-
-```markdown
-# My New Thing
-
-- [Overview](newthing/overview.md)
+```
+content/
+  _index.md                    landing page
+  docs/
+    getting-started/_index.md  sidebar section header
+    getting-started/activate.md
+    bot/...
+    lkm/...
 ```
 
-A list item written without a link renders as a greyed-out placeholder, which is the cheap way to
-stub a page you have not written yet.
+Front matter that matters:
+
+- `weight` -- order within a section. Lower first.
+- `bookFlatSection: true` -- on a section's `_index.md`, renders it as a bold header with its
+  pages listed flat underneath, instead of a collapsible folder.
+
+Adding a project is one new folder with an `_index.md`.
+
+Link between pages with `{{< relref "path/to/page" >}}` rather than a raw path -- a typo then fails
+the build instead of shipping a dead link.
 
 ## Deploy
 
-Push to `main`. The Pages workflow builds and publishes automatically.
+Push to `main`. The Pages workflow builds and publishes automatically. The theme is pinned as a
+submodule, so a theme update is a deliberate commit, never a surprise.
 
 ## Scope
 

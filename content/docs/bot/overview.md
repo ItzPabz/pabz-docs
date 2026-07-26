@@ -1,10 +1,15 @@
+---
+title: Overview
+weight: 1
+---
+
 # Discord Bot
 
 An all-in-one utility bot. Slash commands only, no message-content snooping -- it cannot read your
 messages.
 
-- [Commands](commands.md)
-- [Adding it to your server](invite.md)
+- [Commands]({{< relref "commands" >}})
+- [Adding it to your server]({{< relref "invite" >}})
 
 ## Permissions it asks for
 

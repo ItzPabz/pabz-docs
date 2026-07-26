@@ -1,3 +1,8 @@
+---
+title: Adding it to your server
+weight: 3
+---
+
 # Adding it to your server
 
 You need the **Manage Server** permission on the server you are adding it to.

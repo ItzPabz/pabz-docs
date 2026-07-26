@@ -1,3 +1,8 @@
+---
+title: API reference
+weight: 2
+---
+
 # API reference
 
 Base URL is wherever you host it. Admin endpoints require

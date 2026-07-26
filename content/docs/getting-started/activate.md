@@ -1,3 +1,8 @@
+---
+title: Activating your license
+weight: 1
+---
+
 # Activating your license
 
 Your license key looks like this:

@@ -1,0 +1,23 @@
+baseURL = "https://itzpabz.github.io/pabz-docs/"
+title = "pabz.dev docs"
+theme = "hugo-book"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+# Controls what the right-hand "on this page" column lists.
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3
+
+[params]
+  # GitBook layout: nav left, content middle, "on this page" right.
+  BookToC = true
+  BookTheme = "auto"
+  BookSection = "docs"
+  BookSearch = true
+  BookComments = false
+  BookRepo = "https://github.com/ItzPabz/pabz-docs"
+  # .Path is the source file relative to the project root, already slash-prefixed.
+  # The replace fixes Windows backslashes; it is a no-op on Linux CI.
+  BookEditLink = '{{ .Site.Params.BookRepo }}/edit/main{{ replace .Path "\\" "/" }}'

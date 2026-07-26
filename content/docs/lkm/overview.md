@@ -1,3 +1,8 @@
+---
+title: Overview
+weight: 1
+---
+
 # License Key Manager
 
 The service that issues and validates license keys.
@@ -20,5 +25,5 @@ The payload is readable by anyone holding the key. It is tamper-proof, not secre
 
 ## Pages
 
-- [API reference](api.md)
-- [Verifying a key in your app](verify.md)
+- [API reference]({{< relref "api" >}})
+- [Verifying a key in your app]({{< relref "verify" >}})
